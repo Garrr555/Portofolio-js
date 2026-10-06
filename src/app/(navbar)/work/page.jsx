@@ -73,7 +73,7 @@ export default function Work() {
               </p>
               <div className="border border-white/20"></div>
               <div className="flex items-center gap-4">
-                <Link href={""}>
+                <Link href={`${project?.liveLink}`}>
                   <TooltipProvider delayDuration={100}>
                     <Tooltip>
                       <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex items-center justify-center group">
@@ -86,22 +86,7 @@ export default function Work() {
                   </TooltipProvider>
                 </Link>
 
-                <div className={`${project?.live2 ? "" : "hidden"}`}>
-                  <Link href={""}>
-                    <TooltipProvider delayDuration={100}>
-                      <Tooltip>
-                        <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex items-center justify-center group">
-                          <FiLogIn className="text-3xl text-white group-hover:text-accent" />
-                        </TooltipTrigger>
-                        <TooltipContent>
-                          <p>Login Project</p>
-                        </TooltipContent>
-                      </Tooltip>
-                    </TooltipProvider>
-                  </Link>
-                </div>
-
-                <Link href={""}>
+                <Link href={`${project?.link}`}>
                   <TooltipProvider delayDuration={100}>
                     <Tooltip>
                       <TooltipTrigger className="w-[70px] h-[70px] rounded-full bg-white/5 flex items-center justify-center group">
