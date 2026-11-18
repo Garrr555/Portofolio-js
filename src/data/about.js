@@ -14,6 +14,10 @@ import {
   SiNextdotjs,
   SiTypescript,
   SiFirebase,
+  SiExpress,
+  SiNestjs,
+  SiGo,
+  SiPostgresql,
 } from "react-icons/si";
 
 import {
@@ -23,7 +27,7 @@ import {
   RiFileExcelFill,
 } from "react-icons/ri";
 
-import { TbStack2 , TbStack2Filled, TbHierarchy3} from "react-icons/tb";
+import { TbStack2, TbStack2Filled, TbHierarchy3 } from "react-icons/tb";
 
 export const about = {
   title: "About Me",
@@ -129,7 +133,7 @@ export const education = {
 export const skills = {
   title: "My Skills",
   description:
-    "As a front-end developer, I have expertise in modern web technologies, specializing in building responsive, high-performance applications. I am proficient in JavaScript frameworks like React.js and Next.js, and I leverage tools such as Tailwind CSS and Bootstrap for efficient UI development. Additionally, I have experience with backend technologies like Node.js and Firebase for seamless integration.",
+    "As a front-end developer, I have expertise in modern web technologies, specializing in building responsive, high-performance applications. I am proficient in JavaScript frameworks like React.js and Next.js, and I leverage tools such as Tailwind CSS and Bootstrap for efficient UI development. Additionally, I have experience with backend technologies like Node.js, Express.js, Nest.js, Golang, PostgreSQL and Firebase for seamless integration.",
   skillList: [
     {
       icon: <FaJs />,
@@ -152,6 +156,31 @@ export const skills = {
       link: "https://nextjs.org/",
     },
     {
+      icon: <FaVuejs />,
+      name: "Vue.js",
+      link: "https://vuejs.org/",
+    },
+    {
+      icon: <SiExpress />,
+      name: "Express.js",
+      link: "https://expressjs.com/",
+    },
+    {
+      icon: <SiNestjs />,
+      name: "NestJS",
+      link: "https://nestjs.com/",
+    },
+    {
+      icon: <SiGo />,
+      name: "Golang",
+      link: "https://go.dev/",
+    },
+    {
+      icon: <SiPostgresql />,
+      name: "PostgreSQL",
+      link: "https://www.postgresql.org/",
+    },
+    {
       icon: <SiTailwindcss />,
       name: "Tailwind",
       link: "https://tailwindcss.com/",
@@ -160,11 +189,6 @@ export const skills = {
       icon: <RiSupabaseFill />,
       name: "Supabase",
       link: "https://supabase.com/",
-    },
-    {
-      icon: <FaVuejs />,
-      name: "Vue.js",
-      link: "https://vuejs.org/",
     },
     {
       icon: <TbHierarchy3 />,

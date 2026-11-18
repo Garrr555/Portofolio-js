@@ -117,7 +117,7 @@ export default function Work() {
                         <Image
                           src={project?.image}
                           fill
-                          alt={project?.title}
+                          alt={""}
                           className="object-cover"
                         ></Image>
                       </div>

@@ -34,14 +34,14 @@ export default function Home() {
       role: "Pengembang Front-end",
       greeting: "Halo, Saya",
       description:
-        "seorang Fullstack Developer dengan pengalaman sekitar 1 tahun dalam pengembangan perangkat lunak, dengan spesialisasi pada pengembangan aplikasi web modern. Saya berpengalaman menggunakan TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST API, FastAPI, Java, Spring Boot, PostgreSQL, dan Git. Saya memiliki pengalaman dalam mengembangkan antarmuka pengguna yang responsif, mengintegrasikan API, membangun layanan backend, serta mengelola database melalui proyek profesional, program magang, dan pengembangan mandiri. Saya merupakan pribadi yang cepat belajar, memiliki kemampuan problem-solving yang baik, serta mampu bekerja secara mandiri maupun kolaboratif dalam tim.",
+        "seorang Fullstack Developer dengan pengalaman sekitar 1 tahun dalam pengembangan perangkat lunak, dengan spesialisasi pada pengembangan aplikasi web modern. Saya berpengalaman menggunakan TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST API, FastAPI, Express.js, Nest.js, Golang, PostgreSQL, dan Git. Saya memiliki pengalaman dalam mengembangkan antarmuka pengguna yang responsif, mengintegrasikan API, membangun layanan backend, serta mengelola database melalui proyek profesional, program magang, dan pengembangan mandiri. Saya merupakan pribadi yang cepat belajar, memiliki kemampuan problem-solving yang baik, serta mampu bekerja secara mandiri maupun kolaboratif dalam tim.",
       buttonText: "Inggris",
     },
     en: {
       role: "Front-end Developer",
       greeting: "Hello, I'm",
       description:
-        "as a Fullstack Developer with around 1 years of experience in software development, specializing in modern web application development. Experienced with TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST APIs, FastAPI, Java, Spring Boot, PostgreSQL, and Git. Experienced in developing responsive user interfaces, integrating APIs, implementing backend services, and managing databases through professional projects, internships, and independent development. A fast learner with strong problem-solving skills who is comfortable working both independently and collaboratively.",
+        "as a Fullstack Developer with around 1 years of experience in software development, specializing in modern web application development. Experienced with TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST APIs, FastAPI, Express.js, Nest.js, Golang, PostgreSQL, and Git. Experienced in developing responsive user interfaces, integrating APIs, implementing backend services, and managing databases through professional projects, internships, and independent development. A fast learner with strong problem-solving skills who is comfortable working both independently and collaboratively.",
       buttonText: "Indonesian",
     },
   };

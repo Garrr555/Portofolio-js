@@ -19,21 +19,4 @@ CustomFetch.interceptors.request.use((config) => {
   return config;
 });
 
-export const autoLogin = async () => {
-  try {
-    const response = await CustomFetch.post("/auth/login", {
-      email: Email,
-      password: Password,
-    });
-
-    const token = response.data.token;
-
-    Cookies.set("token", token);
-
-    return token;
-  } catch (error) {
-    console.error("Auto login gagal:", error);
-  }
-};
-
 export default CustomFetch;
