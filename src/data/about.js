@@ -27,12 +27,12 @@ import {
   RiFileExcelFill,
 } from "react-icons/ri";
 
-import { TbStack2, TbStack2Filled, TbHierarchy3 } from "react-icons/tb";
+import { TbHierarchy3 } from "react-icons/tb";
 
 export const about = {
   title: "About Me",
   description:
-    "I am a passionate front-end developer with a strong foundation in web development technologies. I specialize in creating responsive and dynamic web applications using React.js and Next.js. With a keen interest in continuous learning, I actively enhance my skills through online bootcamps and hands-on projects. My experience includes freelance and internship roles, where I have honed my ability to work both independently and within a team.",
+    "I am a Full Stack Developer with around 1 year of experience in software development, specializing in building modern and responsive web applications. I work with TypeScript, React.js, Next.js, Express.js, Golang, and PostgreSQL to develop frontend interfaces, backend services, and database solutions. Through professional projects, internship experience, and independent development, I have gained hands-on experience in building RESTful APIs, integrating frontend and backend systems, managing databases, and developing end-to-end web applications. I am a fast learner with strong problem-solving skills and the ability to work independently or collaboratively within a team.",
   info: [
     { fieldName: "Name", fieldValue: "Mohammad Tegar Ibrahim" },
     { fieldName: "Phone", fieldValue: "(+62) 812 2914 8974" },
@@ -41,9 +41,9 @@ export const about = {
     { fieldName: "Nationality", fieldValue: "Indonesian" },
     { fieldName: "Email", fieldValue: "mohammadtegaribrahim@gmail.com" },
     { fieldName: "Freelance", fieldValue: "Available" },
-    { fieldName: "Languages", fieldValue: "English,Indonesian" },
+    { fieldName: "Languages", fieldValue: "English, Indonesian" },
     { fieldName: "Github", fieldValue: "Garrr555" },
-    { fieldName: "Portofolio", fieldValue: "https://tegar-fe.vercel.app" },
+    { fieldName: "Portfolio", fieldValue: "https://tegar.up.railway.app" },
   ],
 };
 

@@ -4,13 +4,46 @@ import Photo from "@/components/Photo";
 import Social from "@/components/Social";
 import Stats from "@/components/Stats";
 import { Button } from "@/components/ui/button";
-import { useState } from "react";
+import CustomFetch from "@/config/db";
+import { useEffect, useState } from "react";
 import { FiDownload } from "react-icons/fi";
 import { LuLanguages } from "react-icons/lu";
 
 export default function Home() {
+  const Cv = Number(process.env.NEXT_PUBLIC_CV);
+
+  const [isDownloading, setIsDownloading] = useState(false);
   const [language, setLanguage] = useState("en");
   const [isTransitioning, setIsTransitioning] = useState(false);
+
+  const downloadCV = async () => {
+    try {
+      setIsDownloading(true);
+
+      const response = await CustomFetch.get(`/event/${Cv}/download/file`, {
+        responseType: "blob",
+      });
+
+      const url = window.URL.createObjectURL(response.data);
+
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Mohammad_Tegar_Ibrahim.pdf";
+
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+
+      // Beri waktu browser memproses download sebelum menghapus URL
+      setTimeout(() => {
+        window.URL.revokeObjectURL(url);
+      }, 1000);
+    } catch (error) {
+      console.error("Failed to download CV:", error);
+    } finally {
+      setIsDownloading(false);
+    }
+  };
 
   const toggleLanguage = () => {
     setIsTransitioning(true);
@@ -20,28 +53,19 @@ export default function Home() {
     }, 300); // Durasi animasi 500ms
   };
 
-  const handleDownloadCV = () => {
-    const link = document.createElement("a");
-    link.href = "/cv/Mohammad Tegar Ibrahim.pdf"; // Pastikan file cv.pdf ada di folder public
-    link.download = "Mohammad_Tegar_Ibrahim.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
-
   const content = {
     id: {
-      role: "Pengembang Front-end",
+      role: "Full Stack Developer",
       greeting: "Halo, Saya",
       description:
-        "seorang Fullstack Developer dengan pengalaman sekitar 1 tahun dalam pengembangan perangkat lunak, dengan spesialisasi pada pengembangan aplikasi web modern. Saya berpengalaman menggunakan TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST API, FastAPI, Express.js, Nest.js, Golang, PostgreSQL, dan Git. Saya memiliki pengalaman dalam mengembangkan antarmuka pengguna yang responsif, mengintegrasikan API, membangun layanan backend, serta mengelola database melalui proyek profesional, program magang, dan pengembangan mandiri. Saya merupakan pribadi yang cepat belajar, memiliki kemampuan problem-solving yang baik, serta mampu bekerja secara mandiri maupun kolaboratif dalam tim.",
+        "seorang Full Stack Developer dengan pengalaman sekitar 1 tahun dalam pengembangan perangkat lunak, khususnya aplikasi web modern. Saya berpengalaman menggunakan TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, Express.js, Golang, REST API, PostgreSQL, dan Git. Saya memiliki pengalaman dalam membangun antarmuka pengguna yang responsif, mengembangkan layanan backend, merancang dan mengelola database, serta mengintegrasikan API melalui proyek profesional, program magang, dan pengembangan mandiri. Saya merupakan pribadi yang cepat belajar, memiliki kemampuan problem-solving yang baik, serta mampu bekerja secara mandiri maupun kolaboratif dalam tim.",
       buttonText: "Inggris",
     },
     en: {
-      role: "Front-end Developer",
+      role: "Full Stack Developer",
       greeting: "Hello, I'm",
       description:
-        "as a Fullstack Developer with around 1 years of experience in software development, specializing in modern web application development. Experienced with TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, REST APIs, FastAPI, Express.js, Nest.js, Golang, PostgreSQL, and Git. Experienced in developing responsive user interfaces, integrating APIs, implementing backend services, and managing databases through professional projects, internships, and independent development. A fast learner with strong problem-solving skills who is comfortable working both independently and collaboratively.",
+        "a Full Stack Developer with around 1 year of experience in software development, specializing in modern web applications. Experienced in using TypeScript, React.js, Next.js, Tailwind CSS, Redux Toolkit, Zustand, Express.js, Golang, REST APIs, PostgreSQL, and Git. Skilled in building responsive user interfaces, developing backend services, designing and managing databases, and integrating APIs through professional projects, internship programs, and independent development. A fast learner with strong problem-solving skills, capable of working both independently and collaboratively within a team.",
       buttonText: "Indonesian",
     },
   };
@@ -72,10 +96,12 @@ export default function Home() {
                 <Button
                   variant="outline"
                   size="lg"
-                  onClick={handleDownloadCV}
+                  onClick={downloadCV}
                   className="uppercase flex items-center gap-2 xl:w-[200px]"
                 >
-                  <span className="hidden xl:flex">Download cv</span>
+                  <span className="hidden xl:flex">
+                    {isDownloading ? "Downloading..." : "Download CV"}
+                  </span>
                   <FiDownload className="text-xl" />
                 </Button>
                 <Button

@@ -4,7 +4,6 @@ import Header from "@/components/Header";
 import PageTransition from "@/components/PageTransition";
 import StairTransition from "@/components/StairTransition";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -22,8 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata = {
-  title: "Mohammad Tegar Ibrahim | Frontend Developer",
-  description: "Software Engineer | Frontend Developer | Fullstack Developer",
+  title: "Mohammad Tegar Ibrahim | Fullstack Developer",
+  description: "Software Engineer | Fullstack Developer",
 };
 
 export default function RootLayout({ children }) {
